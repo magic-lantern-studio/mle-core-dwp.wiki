@@ -1,6 +1,6 @@
 Welcome to the mle-core-dwp wiki!
 
-This wiki provides user and developer documentation for the Magic Lantern Studio Digital Workprint libraries and tools. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
+This wiki provides user and developer documentation for the Magic Lantern Digital Workprint libraries and tools. To become familiar with Magic Lantern, begin browsing at [Magic Lantern Documentation](https://github.com/magic-lantern-studio/mle-documentation/wiki/Magic-Lantern-Documentation).
 
 Legacy documentation can still be found on the SourceForge wiki at:
 

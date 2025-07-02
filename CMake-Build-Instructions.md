@@ -13,7 +13,7 @@ cmake -Hlinux -Bdwp_release -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMA
 ~~~~~
 
 >[!Note]
-> To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**.
+> To make a Debug version of the build, use **-DCMAKE_BUILD_TYPE=Debug**. You may also wish to use a -B <path-to-build> that is more informative (i.e. -Bdwp_debug).
 
 ## Eclipse IDE Support
 

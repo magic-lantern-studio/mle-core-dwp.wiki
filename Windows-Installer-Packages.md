@@ -1,6 +1,6 @@
 An installer project is available for generating MSI packages for the Windows platform.
 
-* dwp_wix_package: WIX project used to build MSI packages for Release and Debug build artifacts
+* **dwp_wix_package**: WIX project used to build MSI packages for Release and Debug build artifacts
 
 # WIX Project for MSI Packages
 

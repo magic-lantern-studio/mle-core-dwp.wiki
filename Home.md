@@ -11,3 +11,11 @@ Additional Magic Lantern Studio Organization documentation can be found on the [
 Legacy documentation can still be found on the SourceForge wiki at:
 
 * [SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
+
+# Build Environment
+
+## Build Status
+
+ * AppVeyor CI for Ubuntu 22.04 LTS 64-bit: <img src="https://ci.appveyor.com/api/projects/status/6pgwemavf8x68ec9?svg=true" alt="Project Badge">
+
+

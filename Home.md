@@ -12,7 +12,9 @@ Legacy documentation can still be found on the SourceForge wiki at:
 
 * [SourceForge Project Wiki](https://sourceforge.net/p/wz-mle/mlewiki/Main_Page/)
 
-# Build Environment
+# Build Instructions
+
+Build instructions may be found on the [Build Environment](https://github.com/magic-lantern-studio/mle-core-dwp/wiki/Build-Environment) wiki page. Note that the CMake build environment is currently the preferred way to build the libraries for the Linux platform. This is because both Release and Debug versions of the libraries are now supported (where autoconf workflow only supported Release builds).
 
 ## Build Status
 

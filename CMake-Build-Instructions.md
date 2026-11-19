@@ -5,7 +5,7 @@ The _**libdwp**_ Magic Lantern Digital Workprint Library may now be built using 
 
 # Dependencies
 
-* Make version 3.10 or greater
+* CMake version 3.10 or greater
 
 # Run CMake
 

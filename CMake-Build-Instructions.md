@@ -3,6 +3,10 @@ The _**libdwp**_ Magic Lantern Digital Workprint Library may now be built using 
 >[!Note]
 > This is now the preferred way to build _libdwp_. The autoconf process will soon be deprecated (TBD).
 
+# Dependencies
+
+* Make version 3.10 or greater
+
 # Run CMake
 
 To generate a build environment with UNIX Makefiles do the following:

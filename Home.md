@@ -20,12 +20,12 @@ Build instructions may be found on the [Build Environment](https://github.com/ma
 
 Actions CI for Ubuntu 24.04 LTS 64-bit
 <a href="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/continuous-integration-ubuntu-24.04.yml">
-  <img src="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Ubuntu 24.04 build">
+  <img src="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/continuous-integration-ubuntu-24.04.yml/badge.svg" alt="Continuous Integration Ubuntu 24.04 build">
 </a>
 
 Actions CI for Visual Studio 2022
-<a href="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/continuous-integration-msvc17.yml">
-  <img src="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/continuous-integration-msvc17.yml/badge.svg" alt="Windows build">
+<a href="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/continuous-integration-windows-msvc17.yml">
+  <img src="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/continuous-integration-windows-msvc17.yml/badge.svg" alt="Continuous Integration Windows build">
 </a>
 
 

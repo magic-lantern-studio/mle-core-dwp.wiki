@@ -35,3 +35,5 @@ Unit Tests for Ubuntu 24.04 LTS 64-bit
   <img src="https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/unit-tests-ubuntu-24.04.yml/badge.svg" alt="Unit Tests Ubuntu 24.04">
 </a>
 
+See [Unit Tests](Unit-Tests) for what the tests check and how to run them.
+

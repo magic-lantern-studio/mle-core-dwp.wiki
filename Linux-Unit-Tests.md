@@ -12,7 +12,7 @@ The unit tests of **libdwp**, the Magic Lantern Digital Workprint library, and o
 
 # What Is Tested
 
-The tests are built into a shared library, _libdwptest_, which the test runner, _exampleProgram_, loads together with Google Test and the Magic Lantern libraries. Each Google Test case is registered with ctest under its own name, so a failure names the case that failed and `ctest -R` selects cases. There are 1342 tests in a Release and in a Debug build: 1340 Google Test cases (many of them run once for each item, datatype or workprint they apply to) and 2 fuzz tests. In a Release build, 2 of them are skipped, because they check an assertion that only a Debug library has (`TreeTest.InsertBeforeAnItemThatIsNotADescendantViaAPhantomAsserts` and `NotifierTest.RemovingACallbackThatWasNotAddedAsserts`).
+The tests are built into a shared library, _libdwptest_, which the test runner, _exampleProgram_, loads together with Google Test and the Magic Lantern libraries. Each Google Test case is registered with ctest under its own name, so a failure names the case that failed and `ctest -R` selects cases. There are 1343 tests in a Release and in a Debug build: 1341 Google Test cases (many of them run once for each item, datatype or workprint they apply to) and 2 fuzz tests. In a Release build, 2 of them are skipped, because they check an assertion that only a Debug library has (`TreeTest.InsertBeforeAnItemThatIsNotADescendantViaAPhantomAsserts` and `NotifierTest.RemovingACallbackThatWasNotAddedAsserts`).
 
 | Area | Tests | Source | What it checks |
 |------|------:|--------|----------------|
@@ -23,7 +23,7 @@ The tests are built into a shared library, _libdwptest_, which the test runner, 
 | Base classes | 94 | _testBase.cxx_ | the classes that the items are built on: dictionaries, trees, containers, discriminators, finders, notifiers and the include item (reading, writing, copying and populating an included file, environment variables in its name, and the reporting of a file that includes itself or another file in a cycle) |
 | Basic types | 14 | _testString.cxx_, _testInt.cxx_, _testFloat.cxx_, _testFloatArray.cxx_, _testMlVector2.cxx_, _testMlVector3.cxx_, _testMlVector4.cxx_ | the basic values that the workprint reads: strings, ints, floats, float arrays, and 2, 3 and 4 element vectors |
 | Workprints | 6 | _testWorkprint.cxx_ | loading a workprint from a file and from a string, a missing file, resolving an include, finding a property that is missing, and writing a string |
-| Fuzz findings | 5 | _testFuzzFindings.cxx_ | regression tests for the cases that the fuzzer found (a file item that cannot be opened, a bad number at the start of a value, a string that could not be read, an array property without a value, a byte with the high bit in a buffer) |
+| Fuzz findings | 6 | _testFuzzFindings.cxx_ | regression tests for the cases that the fuzzer found (a file item that cannot be opened, a bad number at the start of a value, a string that could not be read, an array property without a value, a byte with the high bit in a buffer, a keyword with a `%`) |
 | Fuzz | 2 | _fuzz/_ | `fuzz-replay` runs every workprint of the test directory through the reader of the workprint, and `fuzz-mutate` runs 20000 mutations of them (with a fixed seed), both without a crash |
 
 The tests find the test workprints by the full path of the source directory, so they can run from any directory.
@@ -89,7 +89,7 @@ Use `-DCMAKE_BUILD_TYPE=Release` for the Release libraries. The `-S` and `-B` op
 
 A successful run ends with:
 ~~~~
-100% tests passed, 0 tests failed out of 1342
+100% tests passed, 0 tests failed out of 1343
 ~~~~
 
 (In a Release build, ctest also lists the 2 skipped tests.) The run takes about 15 seconds (`-j4` runs four tests at a time).
@@ -132,4 +132,4 @@ Three workflows run these tests:
 * [Sanitizers (Ubuntu 24.04)](https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/sanitizers-ubuntu-24.04.yml) builds the library and the tests with AddressSanitizer and UndefinedBehaviorSanitizer, and runs the whole suite and the fuzz replay under them. A memory error, a leak or undefined behavior fails the job.
 * [Fuzz (Ubuntu 24.04)](https://github.com/magic-lantern-studio/mle-core-dwp/actions/workflows/fuzz-ubuntu-24.04.yml) fuzzes the reader with libFuzzer, starting from the workprints of the test directory, each week or when started by hand. A crash fails the job and the input is uploaded.
 
-See also [Continuous Integration](Continuous-Integration). The tests are not run on Windows.
+See also [Continuous Integration](Continuous-Integration). On Windows, see [Windows Unit Tests](Windows-Unit-Tests).

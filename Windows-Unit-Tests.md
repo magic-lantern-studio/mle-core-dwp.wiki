@@ -10,11 +10,11 @@ The unit tests of **DWP.lib**, the Magic Lantern Digital Workprint library, and 
 
 # What Is Tested
 
-The tests are those of the [Linux Unit Tests](Linux-Unit-Tests): the Windows build compiles the sources in "_DigitalWorkprint\test\linux\libDWP-test_", so a change to one of them affects both platforms. See the [table on that page](Linux-Unit-Tests#what-is-tested) for what each area checks. The Windows directory holds the CMake build and, in "_compat_", the replacements for the POSIX functions that the tests use.
+The tests are those of the [Linux Unit Tests](Linux-Unit-Tests): the Windows build compiles the sources in "_DigitalWorkprint\test\linux\libDWP-test_", so a change to one of them affects both platforms. See the [table on that page](Linux-Unit-Tests#what-is-tested) for what each area checks. The Windows directory holds the CMake build and, in "_compat_", the replacements for the POSIX functions that the tests use. It also holds "_testDrivePaths.cxx_", with 4 tests that only Windows has: opening and including workprints by paths with a drive letter or backslashes.
 
 The tests are linked with the static libraries, _DWP.lib_, _DWPModel.lib_, _DWPType.lib_, _DWPBase.lib_, _mlmath.lib_ and _mlutil.lib_ (in a Debug build, the libraries with the postfix `d`). The DLL builds of the libraries are not tested.
 
-The Google Test cases are compiled into one program, _exampleProgram.exe_, and each is registered with ctest under its own name, so a failure names the case that failed and `ctest -R` selects cases. There are 1343 tests: 1341 Google Test cases and 2 fuzz tests, `fuzz-replay` and `fuzz-mutate`, which are run by _fuzzDwpInput.exe_.
+The Google Test cases are compiled into one program, _exampleProgram.exe_, and each is registered with ctest under its own name, so a failure names the case that failed and `ctest -R` selects cases. There are 1347 tests: 1345 Google Test cases and 2 fuzz tests, `fuzz-replay` and `fuzz-mutate`, which are run by _fuzzDwpInput.exe_.
 
 A Debug build runs all of them. A Release build skips 12: the tests that look for memory leaks, and the tests that check an assertion that only a Debug library has.
 
@@ -55,11 +55,11 @@ From the directory of the repository, with `MLE_ROOT` set:
 > ctest --test-dir build/libDWP-test -C Debug --output-on-failure -j4
 ~~~~
 
-Use `Release` in place of `Debug` for the Release libraries. Both can use the same build directory. The build directory must be on the same drive as the sources, because libdwp does not open a path such as "_C:\dir\file.dwp_", and so the tests give it paths without the drive letter.
+Use `Release` in place of `Debug` for the Release libraries. Both can use the same build directory.
 
 A successful run ends with:
 ~~~~
-100% tests passed, 0 tests failed out of 1343
+100% tests passed, 0 tests failed out of 1347
 ~~~~
 
 (In a Release build, ctest also lists the 12 skipped tests.) A Debug run takes about a minute, and a Release run about half a minute (`-j4` runs four tests at a time).
